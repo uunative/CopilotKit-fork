@@ -65,7 +65,7 @@
     "danger": "^12.3.3",
     "eslint": "^8.56.0",
     "eslint-config-custom": "workspace:*",
-    "glob": "^10.3.12",
+    "glob": "^14.0.6",
     "husky": "^9.1.4",
     "install": "^0.13.0",
     "npm": "^10.7.0",
